@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0D0D0F;
+  --color-card: #16161A;
+  --color-card-hover: #1E1E24;
+  --color-primary: #C4B5FD;
+  --color-secondary: #FBCFE8;
+  --color-text: #E5E7EB;
+  --color-text-dim: #9CA3AF;
+  --color-border: #2D2D33;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans antialiased overflow-hidden flex;
+  }
+}
+
+.panel-border {
+  border: 1px solid var(--color-border);
+}
+
+.editable-notes ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.editable-notes ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.editable-notes b {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.editable-notes u {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-dim);
+}
